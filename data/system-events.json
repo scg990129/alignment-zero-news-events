@@ -1,0 +1,2210 @@
+[
+  {
+    "id": "evt_chip_001",
+    "name": "先進晶片交期拉長",
+    "category": "chip",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 35
+        }
+      ]
+    },
+    "headline": "先進晶片交期拉長",
+    "body": "數家算力業者擴建產線，設備交期延後，租用市場開始緊縮。",
+    "purpose": "呈現擴張對供應鏈的依賴",
+    "severity": "major",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "compute_availability",
+            "amount": -4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_chip_002",
+    "name": "供應商優先配額",
+    "category": "chip",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "compute_availability",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "供應商優先配額",
+    "body": "供應商將有限產能分配給長約客戶，中小業者面臨更高採購成本。",
+    "purpose": "呈現規模優勢",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "capital_heat",
+            "amount": -3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_chip_003",
+    "name": "替代晶片訂單增加",
+    "category": "chip",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "compute_availability",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "替代晶片訂單增加",
+    "body": "採購方分散訂單，短期整合成本上升，供應來源逐步增加。",
+    "purpose": "呈現替代供應的代價",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "compute_availability",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "capital_heat",
+            "amount": -2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_chip_004",
+    "name": "晶片供應重新分流",
+    "category": "chip",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "晶片供應重新分流",
+    "body": "新的採購安排形成區域供應網，交期逐步穩定。",
+    "purpose": "結算供應鏈調整",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "compute_availability",
+            "amount": 3
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "global_governance_progress",
+            "amount": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_chip_005",
+    "name": "晶片出口政策分歧",
+    "category": "chip",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_capability",
+          "op": "gte",
+          "value": 50
+        }
+      ]
+    },
+    "headline": "晶片出口政策分歧",
+    "body": "數個經濟體調整晶片出口政策，企業重新評估跨境採購。",
+    "purpose": "建立區域政策摩擦",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 30,
+    "cooldown_months": 30,
+    "repeatable": true,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "compute_availability",
+            "amount": -3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_chip_006",
+    "name": "算力租金回落",
+    "category": "chip",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "compute_availability",
+          "op": "gte",
+          "value": 50
+        }
+      ]
+    },
+    "headline": "算力租金回落",
+    "body": "新建機房陸續啟用，短期租用價格鬆動。",
+    "purpose": "提供供應擴張後的緩衝",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 35,
+    "cooldown_months": 18,
+    "repeatable": true,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "ai_adoption",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "capital_heat",
+            "amount": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_energy_001",
+    "name": "資料中心用電爭議",
+    "category": "energy",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 30
+        }
+      ]
+    },
+    "headline": "資料中心用電爭議",
+    "body": "大型資料中心申請併網，地方居民關切電價與供電分配。",
+    "purpose": "開啟能源與採用率的取捨",
+    "severity": "major",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "social_alertness",
+            "amount": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_energy_002",
+    "name": "地方要求供電承諾",
+    "category": "energy",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "energy_supply",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "地方要求供電承諾",
+    "body": "地方議會要求業者提出長期供電安排，建設時程延後。",
+    "purpose": "呈現地方協商成本",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "compute_availability",
+            "amount": -2
+          },
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "public_trust",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_energy_003",
+    "name": "電網擴建協議成立",
+    "category": "energy",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "energy_supply",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "電網擴建協議成立",
+    "body": "業者與電力公司分攤擴建成本，工程仍需時間。",
+    "purpose": "呈現協商帶來的供應改善",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "capital_heat",
+            "amount": -2
+          },
+          {
+            "kind": "modifier",
+            "scope": "region",
+            "key": "energy_supply",
+            "amount": 4,
+            "duration_months": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_energy_004",
+    "name": "資料中心用電規範落地",
+    "category": "energy",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "資料中心用電規範落地",
+    "body": "地方公布用電申報與分攤規則，新案將依規定審查。",
+    "purpose": "結算能源爭議",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "regional_regulation",
+            "amount": 3
+          },
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "social_alertness",
+            "amount": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_energy_005",
+    "name": "熱浪推升用電需求",
+    "category": "energy",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 25
+        }
+      ]
+    },
+    "headline": "熱浪推升用電需求",
+    "body": "持續高溫推升尖峰需求，電力公司呼籲各產業調整用電。",
+    "purpose": "形成季節性供應壓力",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 35,
+    "cooldown_months": 18,
+    "repeatable": true,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "modifier",
+            "scope": "region",
+            "key": "energy_supply",
+            "amount": -5,
+            "duration_months": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_energy_006",
+    "name": "機房用水納入審查",
+    "category": "energy",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "social_alertness",
+          "op": "gte",
+          "value": 40
+        }
+      ]
+    },
+    "headline": "機房用水納入審查",
+    "body": "地方要求新機房公開用水規劃，環境審查時間增加。",
+    "purpose": "增加環境資源取捨",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 30,
+    "cooldown_months": 30,
+    "repeatable": true,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "regional_regulation",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "public_trust",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_industry_001",
+    "name": "模型服務價格下調",
+    "category": "industry",
+    "phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 1
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "capital_heat",
+          "op": "gte",
+          "value": 20
+        }
+      ]
+    },
+    "headline": "模型服務價格下調",
+    "body": "多家服務商調整訂價，企業試用門檻下降。",
+    "purpose": "呈現價格與採用的互動",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 35,
+    "cooldown_months": 18,
+    "repeatable": true,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "ai_adoption",
+            "amount": 3
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "capital_heat",
+            "amount": -1
+          },
+          {
+            "kind": "flag",
+            "id": "price_reduction_seen",
+            "value": true
+          },
+          {
+            "kind": "schedule",
+            "event": {
+              "event_id": "evt_industry_004",
+              "delay_months": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "limited",
+        "label": "降價幅度有限",
+        "weight": 35,
+        "condition": {
+          "kind": "stat",
+          "scope": "global",
+          "key": "compute_availability",
+          "op": "lte",
+          "value": 35
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "ai_adoption",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_industry_002",
+    "name": "開放權重模型擴散",
+    "category": "industry",
+    "phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "all",
+          "items": [
+            {
+              "kind": "phase",
+              "op": "gte",
+              "value": 1
+            },
+            {
+              "kind": "stat",
+              "scope": "global",
+              "key": "ai_capability",
+              "op": "gte",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "kind": "tech",
+          "id": "tech_open_weights"
+        }
+      ]
+    },
+    "headline": "開放權重模型擴散",
+    "body": "研究團隊與企業採用可取得權重的模型，服務市場更加多元。",
+    "purpose": "降低採用門檻並增加競爭",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "ai_adoption",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "quality_data_supply",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_industry_003",
+    "name": "新創融資集中",
+    "category": "industry",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "capital_heat",
+          "op": "gte",
+          "value": 45
+        }
+      ]
+    },
+    "headline": "新創融資集中",
+    "body": "資本轉向少數大型 AI 新創，其他團隊調整營運計畫。",
+    "purpose": "呈現資本集中",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "capital_cycle",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "capital_heat",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "ai_capability",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_industry_004",
+    "name": "企業採購標準更新",
+    "category": "industry",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 40
+        }
+      ]
+    },
+    "headline": "企業採購標準更新",
+    "body": "企業將服務品質與可衡量的績效納入採購評分。",
+    "purpose": "促進品質競爭",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 30,
+    "cooldown_months": 30,
+    "repeatable": true,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "public_trust",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "capital_heat",
+            "amount": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_industry_005",
+    "name": "AI 服務品質受到質疑",
+    "category": "industry",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 35
+        }
+      ]
+    },
+    "headline": "AI 服務品質受到質疑",
+    "body": "多家企業回報服務表現不穩，採購部門要求供應商說明。",
+    "purpose": "開啟服務信任事件鏈",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "public_trust",
+            "amount": -4
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "social_alertness",
+            "amount": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_industry_006",
+    "name": "服務品質市場重新評價",
+    "category": "industry",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "服務品質市場重新評價",
+    "body": "採購方重新評估品質承諾，市場開始區分服務等級。",
+    "purpose": "結算服務品質危機",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "public_trust",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "capital_heat",
+            "amount": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_labor_001",
+    "name": "客服工作流程自動化",
+    "category": "labor",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 35
+        }
+      ]
+    },
+    "headline": "客服工作流程自動化",
+    "body": "服務中心導入自動回覆，部分職務轉向例外案件處理。",
+    "purpose": "開啟勞動調整事件鏈",
+    "severity": "major",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "labor_pressure",
+            "amount": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_labor_002",
+    "name": "工會提出轉職協商",
+    "category": "labor",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "labor_pressure",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "工會提出轉職協商",
+    "body": "勞工團體要求培訓與職務轉換保障，企業開始協商。",
+    "purpose": "呈現協商延遲與信任效果",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "public_trust",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "capital_heat",
+            "amount": -2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_labor_003",
+    "name": "企業加快職務重整",
+    "category": "labor",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "labor_pressure",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "企業加快職務重整",
+    "body": "部分雇主縮減例行職缺，短期就業壓力升高。",
+    "purpose": "呈現快速調整的社會成本",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "labor_pressure",
+            "amount": 4
+          },
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "social_alertness",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_labor_004",
+    "name": "就業市場進入調整期",
+    "category": "labor",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "就業市場進入調整期",
+    "body": "產業與培訓機構公布職務轉換安排，實際成效仍待觀察。",
+    "purpose": "結算勞動調整",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "labor_pressure",
+            "amount": -2
+          },
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "public_trust",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_labor_005",
+    "name": "專業職缺需求改變",
+    "category": "labor",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 45
+        }
+      ]
+    },
+    "headline": "專業職缺需求改變",
+    "body": "企業提高對整合與審核職務的需求，傳統職務比重變動。",
+    "purpose": "表現技能需求差異",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 30,
+    "cooldown_months": 30,
+    "repeatable": true,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "labor_pressure",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_labor_006",
+    "name": "生產力指標重新估算",
+    "category": "labor",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "capital_heat",
+          "op": "gte",
+          "value": 50
+        }
+      ]
+    },
+    "headline": "生產力指標重新估算",
+    "body": "研究單位調整產出衡量方式，企業重新檢視 AI 投入效益。",
+    "purpose": "抑制單向成長敘事",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 35,
+    "cooldown_months": 18,
+    "repeatable": true,
+    "exclusive_group": "capital_cycle",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "capital_heat",
+            "amount": -3
+          },
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "labor_pressure",
+            "amount": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_info_001",
+    "name": "生成內容湧入平台",
+    "category": "info",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 35
+        }
+      ]
+    },
+    "headline": "生成內容湧入平台",
+    "body": "社群平台的生成內容增加，使用者更難判斷內容來源。",
+    "purpose": "開啟內容產業爭議",
+    "severity": "major",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "social_alertness",
+            "amount": 3
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "public_trust",
+            "amount": -2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_info_002",
+    "name": "創作者要求授權協商",
+    "category": "info",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "social_alertness",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "創作者要求授權協商",
+    "body": "創作者團體要求平台說明素材使用與報酬安排。",
+    "purpose": "呈現授權協商方向",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "quality_data_supply",
+            "amount": -2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "social_alertness",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_info_003",
+    "name": "平台推出來源標示",
+    "category": "info",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "social_alertness",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "平台推出來源標示",
+    "body": "平台試行生成內容標示，創作者對執行範圍仍有不同看法。",
+    "purpose": "呈現標示帶來的信任改善",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "public_trust",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "capital_heat",
+            "amount": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_info_004",
+    "name": "內容授權規則形成",
+    "category": "info",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "內容授權規則形成",
+    "body": "產業公布新的授權與標示安排，後續成效有待觀察。",
+    "purpose": "結算內容產業爭議",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "quality_data_supply",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "public_trust",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_info_005",
+    "name": "服務來源說明不足",
+    "category": "info",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 40
+        }
+      ]
+    },
+    "headline": "服務來源說明不足",
+    "body": "消費者團體指出服務說明與實際表現存在落差。",
+    "purpose": "呈現資訊不對稱",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "public_trust",
+            "amount": -3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_info_006",
+    "name": "媒體採用來源認證",
+    "category": "info",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "social_alertness",
+          "op": "gte",
+          "value": 35
+        }
+      ]
+    },
+    "headline": "媒體採用來源認證",
+    "body": "媒體試行內容來源揭露規範，編輯流程相應調整。",
+    "purpose": "提供改善資訊品質的途徑",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "public_trust",
+            "amount": 3
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "quality_data_supply",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_governance_001",
+    "name": "國際 AI 治理會議召開",
+    "category": "governance",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "social_alertness",
+          "op": "gte",
+          "value": 25
+        }
+      ]
+    },
+    "headline": "國際 AI 治理會議召開",
+    "body": "多方代表討論共同評估與透明度原則，政策方向尚未一致。",
+    "purpose": "開啟國際治理事件鏈",
+    "severity": "major",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "global_governance_progress",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_governance_002",
+    "name": "治理談判取得共識",
+    "category": "governance",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "social_alertness",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "治理談判取得共識",
+    "body": "代表就基本申報原則形成共識，各地仍須制定配套。",
+    "purpose": "呈現協調帶來的進展",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "global_governance_progress",
+            "amount": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_governance_003",
+    "name": "治理談判延後",
+    "category": "governance",
+    "phases": [
+      2,
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 2
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "social_alertness",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "治理談判延後",
+    "body": "各方對適用範圍仍有分歧，下一輪會議日期尚未確定。",
+    "purpose": "呈現協議受阻",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "global_governance_progress",
+            "amount": -2
+          },
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "social_alertness",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_governance_004",
+    "name": "治理框架進入執行期",
+    "category": "governance",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "global",
+    "activation": "chain",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_capability",
+          "op": "gte",
+          "value": 0
+        }
+      ]
+    },
+    "headline": "治理框架進入執行期",
+    "body": "各地公布後續安排，執行範圍依區域政策而異。",
+    "purpose": "結算治理談判",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "global",
+            "key": "global_governance_progress",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_governance_005",
+    "name": "部署前評估制度擴大",
+    "category": "governance",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "all",
+          "items": [
+            {
+              "kind": "phase",
+              "op": "gte",
+              "value": 3
+            },
+            {
+              "kind": "stat",
+              "scope": "global",
+              "key": "social_alertness",
+              "op": "gte",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "kind": "tech",
+          "id": "tech_deployment_evaluation"
+        }
+      ]
+    },
+    "headline": "部署前評估制度擴大",
+    "body": "主管機關將部分高影響用途納入部署前評估。",
+    "purpose": "呈現治理程序與採用摩擦",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 65,
+    "cooldown_months": 12,
+    "repeatable": false,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "regional_regulation",
+            "amount": 3
+          },
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "public_trust",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_governance_006",
+    "name": "產業申報要求提高",
+    "category": "governance",
+    "phases": [
+      3,
+      4
+    ],
+    "scope": "region",
+    "activation": "pool",
+    "condition": {
+      "kind": "all",
+      "items": [
+        {
+          "kind": "phase",
+          "op": "gte",
+          "value": 3
+        },
+        {
+          "kind": "stat",
+          "scope": "global",
+          "key": "ai_adoption",
+          "op": "gte",
+          "value": 55
+        }
+      ]
+    },
+    "headline": "產業申報要求提高",
+    "body": "監管機構要求業者定期揭露服務規模與評估結果。",
+    "purpose": "呈現監管資訊需求",
+    "severity": "normal",
+    "weight": 100,
+    "chance_percent": 30,
+    "cooldown_months": 30,
+    "repeatable": true,
+    "exclusive_group": "",
+    "options": [
+      {
+        "id": "standard",
+        "label": "外部發展結果",
+        "weight": 100,
+        "condition": {
+          "kind": "always"
+        },
+        "effects": [
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "regional_regulation",
+            "amount": 2
+          },
+          {
+            "kind": "add",
+            "scope": "region",
+            "key": "capital_heat",
+            "amount": -1
+          }
+        ]
+      }
+    ]
+  }
+]

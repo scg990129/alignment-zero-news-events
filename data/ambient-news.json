@@ -1,0 +1,392 @@
+[
+  {
+    "id": "amb_001",
+    "headline": "企業 AI 採購預算再創內部新高",
+    "phases": [
+      1
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_002",
+    "headline": "新創簡報改用 AI 產業模板",
+    "phases": [
+      1
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_003",
+    "headline": "雲端業者擴大算力優惠",
+    "phases": [
+      1
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_004",
+    "headline": "企業試辦會議摘要服務",
+    "phases": [
+      1
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_005",
+    "headline": "大學增設 AI 通識課程",
+    "phases": [
+      1
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_006",
+    "headline": "客服導入即時翻譯",
+    "phases": [
+      1
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_007",
+    "headline": "投資論壇增設算力專場",
+    "phases": [
+      1
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_008",
+    "headline": "辦公軟體新增生成功能",
+    "phases": [
+      1
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_009",
+    "headline": "客服中心調整績效指標",
+    "phases": [
+      2
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_010",
+    "headline": "編輯部討論生成內容標示",
+    "phases": [
+      2
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_011",
+    "headline": "企業重估培訓預算",
+    "phases": [
+      2
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_012",
+    "headline": "地方研議機房用電揭露",
+    "phases": [
+      2
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_013",
+    "headline": "消費者要求服務品質說明",
+    "phases": [
+      2
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_014",
+    "headline": "職訓課程增設流程監督",
+    "phases": [
+      2
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_015",
+    "headline": "媒體擴大來源查核",
+    "phases": [
+      2
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_016",
+    "headline": "勞資雙方啟動職務協商",
+    "phases": [
+      2
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_017",
+    "headline": "晶片長約成採購重點",
+    "phases": [
+      3
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_018",
+    "headline": "電網接入排程延長",
+    "phases": [
+      3
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_019",
+    "headline": "區域 AI 規則出現差異",
+    "phases": [
+      3
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_020",
+    "headline": "機房投資轉向供電充足地區",
+    "phases": [
+      3
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_021",
+    "headline": "模型服務商整併傳聞增多",
+    "phases": [
+      3
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_022",
+    "headline": "跨境採購增列政策條款",
+    "phases": [
+      3
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_023",
+    "headline": "地方議會延長用水審查",
+    "phases": [
+      3
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_024",
+    "headline": "治理會議延長協商時程",
+    "phases": [
+      4
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_025",
+    "headline": "企業盤點 AI 流程依賴",
+    "phases": [
+      4
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_026",
+    "headline": "公眾要求定期服務報告",
+    "phases": [
+      4
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_027",
+    "headline": "產業討論自動化退出機制",
+    "phases": [
+      4
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_028",
+    "headline": "地方更新 AI 服務應變預案",
+    "phases": [
+      4
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_029",
+    "headline": "研究機構追蹤制度依賴",
+    "phases": [
+      4
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  },
+  {
+    "id": "amb_030",
+    "headline": "治理預算成為年度辯論焦點",
+    "phases": [
+      4
+    ],
+    "condition": {
+      "kind": "always"
+    },
+    "weight": 100,
+    "cooldown_months": 12,
+    "content_type": "fiction"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "ambient_ids": [
+    "amb_001",
+    "amb_002",
+    "amb_003",
+    "amb_009",
+    "amb_010",
+    "amb_011",
+    "amb_017",
+    "amb_018",
+    "amb_024",
+    "amb_030"
+  ],
+  "event_ids": [
+    "evt_energy_001",
+    "evt_energy_002",
+    "evt_energy_003",
+    "evt_energy_004",
+    "evt_labor_001",
+    "evt_labor_002",
+    "evt_labor_003",
+    "evt_labor_004",
+    "evt_chip_001",
+    "evt_industry_001",
+    "evt_chip_005",
+    "evt_governance_001"
+  ],
+  "chain_ids": [
+    "chain_energy_001",
+    "chain_labor_002"
+  ],
+  "historical_ids": [
+    "hist_001",
+    "hist_002",
+    "hist_003"
+  ]
+}

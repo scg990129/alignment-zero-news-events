@@ -1,0 +1,177 @@
+[
+  {
+    "id": "eniac",
+    "title": "Computer History Museum · ENIAC",
+    "url": "https://www.computerhistory.org/chess/stl-42fa8835902ab/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "computers",
+    "title": "Computer History Museum · Computers timeline",
+    "url": "https://www.computerhistory.org/timeline/computers/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "y1964",
+    "title": "Computer History Museum · 1964",
+    "url": "https://www.computerhistory.org/timeline/1964/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "y1971",
+    "title": "Computer History Museum · 1971",
+    "url": "https://www.computerhistory.org/timeline/1971/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "y1977",
+    "title": "Computer History Museum · 1977",
+    "url": "https://www.computerhistory.org/timeline/1977/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "y1981",
+    "title": "Computer History Museum · 1981",
+    "url": "https://www.computerhistory.org/timeline/1981/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "y1984",
+    "title": "Computer History Museum · 1984",
+    "url": "https://www.computerhistory.org/timeline/1984/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "arpanet",
+    "title": "Computer History Museum · Connected World",
+    "url": "https://www.computerhistory.org/blog/history-of-the-future-october-29-1969-fifty-years-of-a-connected-world/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "cern",
+    "title": "CERN · The birth of the Web",
+    "url": "https://home.cern/science/computing/the-birth-of-the-web",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "cern35",
+    "title": "CERN · World Wide Web at 35",
+    "url": "https://home.cern/world-wide-web-35/",
+    "published_on": "2024-03-27",
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "y1993",
+    "title": "Computer History Museum · 1993",
+    "url": "https://www.computerhistory.org/timeline/1993/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "web",
+    "title": "Computer History Museum · The Web",
+    "url": "https://www.computerhistory.org/revolution/the-web/20/403",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "ai",
+    "title": "Stanford AI100 · AI timeline",
+    "url": "https://ai100.stanford.edu/about/history",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "stanford",
+    "title": "Stanford AI100 · A Short History of AI",
+    "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+    "published_on": "2016",
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "index17",
+    "title": "Stanford AI Index 2017",
+    "url": "https://hai.stanford.edu/assets/files/2020-10/AI%20Index%202017%20Annual%20Report.pdf",
+    "published_on": "2017",
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "dendral",
+    "title": "Computer History Museum · Edward Feigenbaum",
+    "url": "https://www.computerhistory.org/profile/edward-feigenbaum/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "gutenberg",
+    "title": "Project Gutenberg · History",
+    "url": "https://www.gutenberg.org/about/background/history_and_philosophy.html",
+    "published_on": "1992",
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "arxiv",
+    "title": "arXiv Annual Report 2023",
+    "url": "https://info.arxiv.org/about/reports/2023_arXiv_annual_report.pdf",
+    "published_on": "2023",
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "jstor",
+    "title": "JSTOR · Our history",
+    "url": "https://about.jstor.org/who-we-are/history/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "wiki",
+    "title": "Wikimedia · Wiki history",
+    "url": "https://diff.wikimedia.org/2025/11/10/wikipedia-is-turning-25-older-wiser-and-now-fully-referenced-citation-needed/",
+    "published_on": "2025-11-10",
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "wiki15",
+    "title": "Wikimedia · Wikipedia 15",
+    "url": "https://diff.wikimedia.org/2016/01/14/wikipedia-15-foundation-endowment/",
+    "published_on": "2016-01-14",
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "bt",
+    "title": "Computer History Museum · 2001",
+    "url": "https://www.computerhistory.org/timeline/2001/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "marc",
+    "title": "Library of Congress · MARC FAQ",
+    "url": "https://www.loc.gov/marc/faq.html",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "netscape",
+    "title": "Computer History Museum · Netscape IPO",
+    "url": "https://www.computerhistory.org/tdih/august/8/",
+    "published_on": null,
+    "accessed_on": "2026-12-30"
+  },
+  {
+    "id": "index25",
+    "title": "Stanford AI Index 2025 · Economy",
+    "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report/economy",
+    "published_on": "2025",
+    "accessed_on": "2026-12-30"
+  }
+]

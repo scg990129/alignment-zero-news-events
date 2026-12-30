@@ -1,0 +1,926 @@
+[
+  {
+    "id": "hist_001",
+    "category": "computer",
+    "title": "大型電子電腦走入公眾視野",
+    "summary": "ENIAC 在賓夕法尼亞大學完成並公開展示，當時的運算設備需要大量空間與人力。",
+    "year_start": 1946,
+    "year_end": 1946,
+    "tags": [
+      "mainframe"
+    ],
+    "sources": [
+      {
+        "id": "eniac",
+        "title": "Computer History Museum · ENIAC",
+        "url": "https://www.computerhistory.org/chess/stl-42fa8835902ab/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_chip_001",
+      "evt_chip_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_002",
+    "category": "computer",
+    "title": "Whirlwind 完成建置",
+    "summary": "麻省理工學院的 Whirlwind 完成建置，其發展推動了即時運算與記憶體研究。",
+    "year_start": 1951,
+    "year_end": 1951,
+    "tags": [
+      "mainframe"
+    ],
+    "sources": [
+      {
+        "id": "computers",
+        "title": "Computer History Museum · Computers timeline",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_chip_001",
+      "evt_chip_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_003",
+    "category": "computer",
+    "title": "IBM 推出 System/360 家族",
+    "summary": "IBM 宣布一系列相容的電腦系統，讓企業得以在同一產品家族中選擇不同規模的設備。",
+    "year_start": 1964,
+    "year_end": 1964,
+    "tags": [
+      "mainframe"
+    ],
+    "sources": [
+      {
+        "id": "y1964",
+        "title": "Computer History Museum · 1964",
+        "url": "https://www.computerhistory.org/timeline/1964/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_chip_001",
+      "evt_chip_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_004",
+    "category": "computer",
+    "title": "微處理器登上產品廣告",
+    "summary": "Intel 以 4004 微處理器為主題刊登廣告。處理功能整合到晶片，改變了設備設計的選擇。",
+    "year_start": 1971,
+    "year_end": 1971,
+    "tags": [
+      "chips"
+    ],
+    "sources": [
+      {
+        "id": "y1971",
+        "title": "Computer History Museum · 1971",
+        "url": "https://www.computerhistory.org/timeline/1971/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_chip_001",
+      "evt_chip_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_005",
+    "category": "computer",
+    "title": "家用電腦面向一般消費者",
+    "summary": "Apple II 以較完整的產品形式上市，個人電腦的使用者逐漸擴及家庭。",
+    "year_start": 1977,
+    "year_end": 1977,
+    "tags": [
+      "personal"
+    ],
+    "sources": [
+      {
+        "id": "y1977",
+        "title": "Computer History Museum · 1977",
+        "url": "https://www.computerhistory.org/timeline/1977/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_chip_001",
+      "evt_chip_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_006",
+    "category": "computer",
+    "title": "IBM 個人電腦進入辦公室",
+    "summary": "IBM 推出個人電腦，企業採購與軟體市場隨之擴展。",
+    "year_start": 1981,
+    "year_end": 1981,
+    "tags": [
+      "personal"
+    ],
+    "sources": [
+      {
+        "id": "y1981",
+        "title": "Computer History Museum · 1981",
+        "url": "https://www.computerhistory.org/timeline/1981/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_chip_001",
+      "evt_chip_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_007",
+    "category": "computer",
+    "title": "圖形桌面成為電腦賣點",
+    "summary": "Macintosh 上市，圖形介面成為個人電腦行銷的重要特色。",
+    "year_start": 1984,
+    "year_end": 1984,
+    "tags": [
+      "personal"
+    ],
+    "sources": [
+      {
+        "id": "y1984",
+        "title": "Computer History Museum · 1984",
+        "url": "https://www.computerhistory.org/timeline/1984/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_chip_001",
+      "evt_chip_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_008",
+    "category": "internet",
+    "title": "研究網路連結兩處研究機構",
+    "summary": "ARPANET 在 1969 年連結 UCLA 與史丹佛研究機構，成為早期電腦網路發展的一部分。",
+    "year_start": 1969,
+    "year_end": 1969,
+    "tags": [
+      "network"
+    ],
+    "sources": [
+      {
+        "id": "arpanet",
+        "title": "Computer History Museum · Connected World",
+        "url": "https://www.computerhistory.org/blog/history-of-the-future-october-29-1969-fifty-years-of-a-connected-world/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_009",
+    "category": "internet",
+    "title": "CERN 提出資訊連結構想",
+    "summary": "CERN 的研究工作催生了以網路連結文件的提案，目的是改善研究資訊共享。",
+    "year_start": 1989,
+    "year_end": 1989,
+    "tags": [
+      "web"
+    ],
+    "sources": [
+      {
+        "id": "cern",
+        "title": "CERN · The birth of the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_010",
+    "category": "internet",
+    "title": "第一個網站開始運作",
+    "summary": "CERN 的首個網站介紹全球資訊網計畫本身，並以早期瀏覽工具供人閱讀。",
+    "year_start": 1990,
+    "year_end": 1990,
+    "tags": [
+      "web"
+    ],
+    "sources": [
+      {
+        "id": "cern35",
+        "title": "CERN · World Wide Web at 35",
+        "url": "https://home.cern/world-wide-web-35/",
+        "published_on": "2024-03-27",
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_011",
+    "category": "internet",
+    "title": "文字瀏覽器擴大網頁可及性",
+    "summary": "CERN 推出行模式瀏覽器，讓較多類型的電腦能讀取網頁。",
+    "year_start": 1992,
+    "year_end": 1992,
+    "tags": [
+      "web"
+    ],
+    "sources": [
+      {
+        "id": "cern",
+        "title": "CERN · The birth of the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_012",
+    "category": "internet",
+    "title": "CERN 公開全球資訊網軟體",
+    "summary": "CERN 將全球資訊網軟體置於公眾領域，降低其他機構採用的門檻。",
+    "year_start": 1993,
+    "year_end": 1993,
+    "tags": [
+      "web"
+    ],
+    "sources": [
+      {
+        "id": "cern",
+        "title": "CERN · The birth of the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_013",
+    "category": "internet",
+    "title": "Mosaic 帶動網頁普及",
+    "summary": "NCSA 的 Mosaic 瀏覽器讓圖文網頁更容易使用，協助全球資訊網走出研究圈。",
+    "year_start": 1993,
+    "year_end": 1993,
+    "tags": [
+      "web"
+    ],
+    "sources": [
+      {
+        "id": "y1993",
+        "title": "Computer History Museum · 1993",
+        "url": "https://www.computerhistory.org/timeline/1993/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_014",
+    "category": "ai",
+    "title": "機器能否思考成為研究問題",
+    "summary": "圖靈在論文中討論機器智慧與評估機器行為的問題，為後來的研究留下重要議題。",
+    "year_start": 1950,
+    "year_end": 1950,
+    "tags": [
+      "ai"
+    ],
+    "sources": [
+      {
+        "id": "ai",
+        "title": "Stanford AI100 · AI timeline",
+        "url": "https://ai100.stanford.edu/about/history",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_005",
+      "evt_governance_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_015",
+    "category": "ai",
+    "title": "達特茅斯聚會聚焦人工智慧",
+    "summary": "研究者在夏季研究計畫中交流如何讓機器模擬智慧活動，人工智慧逐漸成為研究領域名稱。",
+    "year_start": 1956,
+    "year_end": 1956,
+    "tags": [
+      "ai"
+    ],
+    "sources": [
+      {
+        "id": "ai",
+        "title": "Stanford AI100 · AI timeline",
+        "url": "https://ai100.stanford.edu/about/history",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_005",
+      "evt_governance_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_016",
+    "category": "ai",
+    "title": "DENDRAL 展示專家知識的價值",
+    "summary": "史丹佛團隊發展 DENDRAL，運用領域知識協助化學分析，成為早期專家系統代表。",
+    "year_start": 1965,
+    "year_end": 1970,
+    "tags": [
+      "expert"
+    ],
+    "sources": [
+      {
+        "id": "dendral",
+        "title": "Computer History Museum · Edward Feigenbaum",
+        "url": "https://www.computerhistory.org/profile/edward-feigenbaum/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_005",
+      "evt_governance_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_017",
+    "category": "ai",
+    "title": "Deep Blue 贏得西洋棋對局",
+    "summary": "IBM 的 Deep Blue 在六局對賽中擊敗世界棋王，展示電腦在特定任務上的能力。",
+    "year_start": 1997,
+    "year_end": 1997,
+    "tags": [
+      "games"
+    ],
+    "sources": [
+      {
+        "id": "ai",
+        "title": "Stanford AI100 · AI timeline",
+        "url": "https://ai100.stanford.edu/about/history",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_005",
+      "evt_governance_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_018",
+    "category": "ai",
+    "title": "Watson 登上知識問答舞台",
+    "summary": "IBM Watson 在電視問答節目中擊敗兩位知名參賽者，帶動對語言問答系統的關注。",
+    "year_start": 2011,
+    "year_end": 2011,
+    "tags": [
+      "games"
+    ],
+    "sources": [
+      {
+        "id": "ai",
+        "title": "Stanford AI100 · AI timeline",
+        "url": "https://ai100.stanford.edu/about/history",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_005",
+      "evt_governance_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_019",
+    "category": "ai",
+    "title": "AlphaGo 與李世乭進行圍棋對局",
+    "summary": "AlphaGo 在五局對賽中贏得四局，成為深度學習應用受到關注的里程碑。",
+    "year_start": 2016,
+    "year_end": 2016,
+    "tags": [
+      "games"
+    ],
+    "sources": [
+      {
+        "id": "index17",
+        "title": "Stanford AI Index 2017",
+        "url": "https://hai.stanford.edu/assets/files/2020-10/AI%20Index%202017%20Annual%20Report.pdf",
+        "published_on": "2017",
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_005",
+      "evt_governance_001"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_020",
+    "category": "knowledge",
+    "title": "Project Gutenberg 展開電子書工作",
+    "summary": "Michael Hart 在大型電腦上輸入《美國獨立宣言》，開啟後來的電子書計畫。",
+    "year_start": 1971,
+    "year_end": 1971,
+    "tags": [
+      "library"
+    ],
+    "sources": [
+      {
+        "id": "gutenberg",
+        "title": "Project Gutenberg · History",
+        "url": "https://www.gutenberg.org/about/background/history_and_philosophy.html",
+        "published_on": "1992",
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_002",
+      "evt_info_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_021",
+    "category": "knowledge",
+    "title": "arXiv 開始分享研究論文",
+    "summary": "arXiv 自 1991 年起提供研究成果分享服務，讓學術預印本有了持續運作的集散地。",
+    "year_start": 1991,
+    "year_end": 1991,
+    "tags": [
+      "papers"
+    ],
+    "sources": [
+      {
+        "id": "arxiv",
+        "title": "arXiv Annual Report 2023",
+        "url": "https://info.arxiv.org/about/reports/2023_arXiv_annual_report.pdf",
+        "published_on": "2023",
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_002",
+      "evt_info_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_022",
+    "category": "knowledge",
+    "title": "JSTOR 建立期刊數位典藏",
+    "summary": "JSTOR 成立，將期刊舊刊數位化的構想用於緩解圖書館空間壓力並改善研究取用。",
+    "year_start": 1995,
+    "year_end": 1995,
+    "tags": [
+      "papers"
+    ],
+    "sources": [
+      {
+        "id": "jstor",
+        "title": "JSTOR · Our history",
+        "url": "https://about.jstor.org/who-we-are/history/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_002",
+      "evt_info_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_023",
+    "category": "knowledge",
+    "title": "第一個 wiki 出現",
+    "summary": "Wikimedia 的歷史回顧將 WikiWikiWeb 的出現列在 1995 年，這類協作頁面後來成為百科全書的重要形式。",
+    "year_start": 1995,
+    "year_end": 1995,
+    "tags": [
+      "wiki"
+    ],
+    "sources": [
+      {
+        "id": "wiki",
+        "title": "Wikimedia · Wiki history",
+        "url": "https://diff.wikimedia.org/2025/11/10/wikipedia-is-turning-25-older-wiser-and-now-fully-referenced-citation-needed/",
+        "published_on": "2025-11-10",
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_002",
+      "evt_info_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_024",
+    "category": "knowledge",
+    "title": "圖書館整合書目格式",
+    "summary": "美國與加拿大的書目格式在 1997 年整合為 MARC 21，便利圖書館交換書目資料。",
+    "year_start": 1997,
+    "year_end": 1997,
+    "tags": [
+      "library"
+    ],
+    "sources": [
+      {
+        "id": "marc",
+        "title": "Library of Congress · MARC FAQ",
+        "url": "https://www.loc.gov/marc/faq.html",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_002",
+      "evt_info_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_025",
+    "category": "knowledge",
+    "title": "Wikipedia 邀請讀者共同編寫",
+    "summary": "Wikipedia 於 2001 年以英文啟動，隨後擴及其他語言，由志願者共同編輯條目。",
+    "year_start": 2001,
+    "year_end": 2001,
+    "tags": [
+      "wiki"
+    ],
+    "sources": [
+      {
+        "id": "wiki15",
+        "title": "Wikimedia · Wikipedia 15",
+        "url": "https://diff.wikimedia.org/2016/01/14/wikipedia-15-foundation-endowment/",
+        "published_on": "2016-01-14",
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_002",
+      "evt_info_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_026",
+    "category": "knowledge",
+    "title": "BitTorrent 進入內容分發市場",
+    "summary": "BitTorrent 於 2001 年推出，成為點對點檔案分發的代表之一，也引起著作權人的關注。",
+    "year_start": 2001,
+    "year_end": 2001,
+    "tags": [
+      "distribution"
+    ],
+    "sources": [
+      {
+        "id": "bt",
+        "title": "Computer History Museum · 2001",
+        "url": "https://www.computerhistory.org/timeline/2001/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_info_002",
+      "evt_info_003"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_027",
+    "category": "hype",
+    "title": "Netscape 上市引發市場關注",
+    "summary": "Netscape 上市首日股價大幅波動，瀏覽器產業成為網路商業期待的焦點。",
+    "year_start": 1995,
+    "year_end": 1995,
+    "tags": [
+      "investment"
+    ],
+    "sources": [
+      {
+        "id": "netscape",
+        "title": "Computer History Museum · Netscape IPO",
+        "url": "https://www.computerhistory.org/tdih/august/8/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_003",
+      "evt_labor_006"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_028",
+    "category": "hype",
+    "title": "網路股熱潮轉為修正",
+    "summary": "網路產業熱潮過後，科技股在 2001 年持續承受下跌壓力，企業重新面對營收問題。",
+    "year_start": 2000,
+    "year_end": 2001,
+    "tags": [
+      "investment"
+    ],
+    "sources": [
+      {
+        "id": "bt",
+        "title": "Computer History Museum · 2001",
+        "url": "https://www.computerhistory.org/timeline/2001/",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_003",
+      "evt_labor_006"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_029",
+    "category": "hype",
+    "title": "Web 2.0 重啟參與式網路期待",
+    "summary": "部落格、協作百科與社群服務擴展，網路商業敘事轉向使用者參與。此處年代為概略區間。",
+    "year_start": 2000,
+    "year_end": 2005,
+    "tags": [
+      "investment"
+    ],
+    "sources": [
+      {
+        "id": "web",
+        "title": "Computer History Museum · The Web",
+        "url": "https://www.computerhistory.org/revolution/the-web/20/403",
+        "published_on": null,
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_003",
+      "evt_labor_006"
+    ],
+    "content_type": "history"
+  },
+  {
+    "id": "hist_030",
+    "category": "hype",
+    "title": "生成式 AI 投資升溫",
+    "summary": "史丹佛 AI Index 記錄生成式 AI 私人投資在 2024 年較 2022 年明顯增加；投資金額不代表獲利。",
+    "year_start": 2022,
+    "year_end": 2024,
+    "tags": [
+      "investment"
+    ],
+    "sources": [
+      {
+        "id": "index25",
+        "title": "Stanford AI Index 2025 · Economy",
+        "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report/economy",
+        "published_on": "2025",
+        "accessed_on": "2026-12-30"
+      }
+    ],
+    "display_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "related_event_ids": [
+      "evt_industry_003",
+      "evt_labor_006"
+    ],
+    "content_type": "history"
+  }
+]

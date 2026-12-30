@@ -1,0 +1,326 @@
+[
+  {
+    "id": "chain_energy_001",
+    "name": "資料中心能源爭議",
+    "start_event_id": "evt_energy_001",
+    "event_ids": [
+      "evt_energy_001",
+      "evt_energy_002",
+      "evt_energy_003",
+      "evt_energy_004"
+    ],
+    "transitions": [
+      {
+        "from": "evt_energy_001",
+        "to": "evt_energy_002",
+        "condition": {
+          "kind": "stat",
+          "scope": "region",
+          "key": "energy_supply",
+          "op": "lte",
+          "value": 58
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_energy_001",
+        "to": "evt_energy_003",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_energy_002",
+        "to": "evt_energy_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_energy_003",
+        "to": "evt_energy_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      }
+    ],
+    "terminal_ids": [
+      "evt_energy_004"
+    ],
+    "expiry_months": 18,
+    "impact": "地方供電緊張時偏向要求承諾，供電充足時偏向擴建協議。"
+  },
+  {
+    "id": "chain_labor_002",
+    "name": "AI 自動化與勞動市場調整",
+    "start_event_id": "evt_labor_001",
+    "event_ids": [
+      "evt_labor_001",
+      "evt_labor_002",
+      "evt_labor_003",
+      "evt_labor_004"
+    ],
+    "transitions": [
+      {
+        "from": "evt_labor_001",
+        "to": "evt_labor_002",
+        "condition": {
+          "kind": "stat",
+          "scope": "region",
+          "key": "public_trust",
+          "op": "gte",
+          "value": 65
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_labor_001",
+        "to": "evt_labor_003",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_labor_002",
+        "to": "evt_labor_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_labor_003",
+        "to": "evt_labor_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      }
+    ],
+    "terminal_ids": [
+      "evt_labor_004"
+    ],
+    "expiry_months": 18,
+    "impact": "信任較高時進入協商，否則進入快速重整。"
+  },
+  {
+    "id": "chain_chip_003",
+    "name": "晶片供應與國際政策分裂",
+    "start_event_id": "evt_chip_001",
+    "event_ids": [
+      "evt_chip_001",
+      "evt_chip_002",
+      "evt_chip_003",
+      "evt_chip_004"
+    ],
+    "transitions": [
+      {
+        "from": "evt_chip_001",
+        "to": "evt_chip_002",
+        "condition": {
+          "kind": "stat",
+          "scope": "global",
+          "key": "compute_availability",
+          "op": "lte",
+          "value": 45
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_chip_001",
+        "to": "evt_chip_003",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_chip_002",
+        "to": "evt_chip_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_chip_003",
+        "to": "evt_chip_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      }
+    ],
+    "terminal_ids": [
+      "evt_chip_004"
+    ],
+    "expiry_months": 18,
+    "impact": "供應緊張時採優先配額，否則擴大替代採購。"
+  },
+  {
+    "id": "chain_content_004",
+    "name": "AI 內容產業與版權爭議",
+    "start_event_id": "evt_info_001",
+    "event_ids": [
+      "evt_info_001",
+      "evt_info_002",
+      "evt_info_003",
+      "evt_info_004"
+    ],
+    "transitions": [
+      {
+        "from": "evt_info_001",
+        "to": "evt_info_002",
+        "condition": {
+          "kind": "stat",
+          "scope": "global",
+          "key": "social_alertness",
+          "op": "gte",
+          "value": 34
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_info_001",
+        "to": "evt_info_003",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_info_002",
+        "to": "evt_info_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_info_003",
+        "to": "evt_info_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      }
+    ],
+    "terminal_ids": [
+      "evt_info_004"
+    ],
+    "expiry_months": 18,
+    "impact": "警戒升高時先協商授權，否則平台先推標示。"
+  },
+  {
+    "id": "chain_governance_005",
+    "name": "國際 AI 治理協議",
+    "start_event_id": "evt_governance_001",
+    "event_ids": [
+      "evt_governance_001",
+      "evt_governance_002",
+      "evt_governance_003",
+      "evt_governance_004"
+    ],
+    "transitions": [
+      {
+        "from": "evt_governance_001",
+        "to": "evt_governance_002",
+        "condition": {
+          "kind": "stat",
+          "scope": "global",
+          "key": "global_governance_progress",
+          "op": "gte",
+          "value": 24
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_governance_001",
+        "to": "evt_governance_003",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_governance_002",
+        "to": "evt_governance_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_governance_003",
+        "to": "evt_governance_004",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      }
+    ],
+    "terminal_ids": [
+      "evt_governance_004"
+    ],
+    "expiry_months": 18,
+    "impact": "治理進度較高時形成共識，否則延後。"
+  },
+  {
+    "id": "chain_service_006",
+    "name": "AI 服務品質與公眾信任危機",
+    "start_event_id": "evt_industry_005",
+    "event_ids": [
+      "evt_industry_005",
+      "evt_info_005",
+      "evt_info_006",
+      "evt_industry_006"
+    ],
+    "transitions": [
+      {
+        "from": "evt_industry_005",
+        "to": "evt_info_005",
+        "condition": {
+          "kind": "stat",
+          "scope": "global",
+          "key": "public_trust",
+          "op": "lte",
+          "value": 65
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_industry_005",
+        "to": "evt_info_006",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_info_005",
+        "to": "evt_industry_006",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      },
+      {
+        "from": "evt_info_006",
+        "to": "evt_industry_006",
+        "condition": {
+          "kind": "always"
+        },
+        "delay_months": 2
+      }
+    ],
+    "terminal_ids": [
+      "evt_industry_006"
+    ],
+    "expiry_months": 18,
+    "impact": "信任偏低時先出現服務說明爭議，否則媒體先採用來源認證。"
+  }
+]
